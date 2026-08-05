@@ -1,10 +1,10 @@
-#Job Board Project
+###Job Board Project
 
 This is a Job Board project built using Django, a high-level Python web framework. The project provides a platform for employers to post job vacancies and for job seekers to search and apply for those vacancies.
 
 ---
 
-##Entities
+###Entities
 
 The Job Board project consists of the following entities:
 
@@ -55,7 +55,7 @@ The Job Board project consists of the following entities:
     - logo: The logo image of the company.
 ---
 
-##Features
+###Features
 
 - User Registration and Authentication: Users can create an account, log in, and log out. Authentication is required for certain actions, such as posting job vacancies or applying for jobs.
 - CRUD: employers can create, update, delete vacancies.
@@ -63,7 +63,7 @@ The Job Board project consists of the following entities:
 
 ---
 
-##Installation
+###Installation
 
 1. Clone the repository:
 ```
